@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link 
+        rel="stylesheet" 
+        href="{{ url_for('static', filename='css/homepage.css') }}" 
+        type="text/css"
+    >
+    <title>Login</title>
+    </head>
+    <body>
+        <div id="pageContainer">
+            <div id="form">
+                <div id="formDescription">
+                    <h2> Welcome Back! </h2>
+                    <p> Sign into your account. </p>
+                    <form id="loginForm">
+                       <div class="formElement">
+                        <label for="userEmail"> Email </label>
+                        <input 
+                            id="userEmail" 
+                            class="formTextInput" 
+                            name="email"
+                            placeholder="Enter your email"
+                            type="text"
+                        >
+                       </div> 
+                       <div class="formElement">
+                            <label for="userPassword"> Password </label>
+                            <input 
+                                id="userPassword" 
+                                class="formTextInput"
+                                name="password" 
+                                placeholder="Enter your password"
+                                type="text"
+                            >
+                       </div>
+                       <div>
+                            <button type="submit"> Login </button>
+                       </div> 
+                    </form>
+                    <div id="informational">
+                        <p> Don't have an account? </p>
+                        <p id="signupRoute"> Sign Up </p>
+                    </div>
+                </div>
+            </div>
+            <div id="companyImageContainer">
+                <img 
+                    id="companyImage" 
+                    src="{{ url_for('static', filename='resource/companyImage.jpeg') }}"
+                    alt=""
+                />
+            </div>
+        </div>
+        <script type="module" src="{{ url_for('static', filename='js/login.js') }}"></script>
+    </body>
+</html>

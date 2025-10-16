@@ -1,0 +1,53 @@
+#pageContainer{
+    display: flex;
+    color: #9e9ea7;
+}
+#form, #companyImageContainer, #companyImage {
+    width: 100%;
+}
+#form {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#formDescription {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+}
+#formDescription h2, p {
+    align-self: center;
+}
+.formElement {
+    display: flex;
+    flex-direction: column;
+    padding: 0.2rem;
+}
+.formTextInput {
+    border: 1px solid #d3d3d4;
+    padding: 0.2rem;
+}
+#loginForm {
+    gap: 0.2rem;
+    display: flex;
+    flex-direction: column;
+}
+
+#pageContainer button[type="submit"] {
+    color: white;
+    background-color: black;
+    border: none;
+    width: 100%;
+    padding: 0.2rem;
+}
+#informational {
+    display: flex;
+    font-size: smaller;
+    gap: 0.3rem;
+}
+#signupRoute {
+    cursor: pointer; 
+    color:blue; 
+    text-decoration:underline;
+}
